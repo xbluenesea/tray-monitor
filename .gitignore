@@ -1,0 +1,6 @@
+# 런타임 로그 (앱이 계속 기록하므로 버전 관리 제외)
+SystemTrayMonitor.log
+
+# 앱이 실행될 때마다 바뀌는 상태 파일 (노이즈 방지)
+llm-tok.json
+placement.ini
